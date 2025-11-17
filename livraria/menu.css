@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-image: url(fundo.jpg);
+    background-size: cover;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+#principal {
+    background-image: none;
+    width: 700px;
+    height: 180px;
+    line-height: 130px;
+    background-color: sienna;
+    border: blanchedalmond groove 10px;
+    margin: 150px auto;
+    border-radius: 12px;
+}
+.menu{
+    text-align: center;
+    background-image: none;
+}
+.menu li{display: inline-block;
+    background-image: none;
+margin: 0 8px;}
+.menu li a{
+    background-image: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    color:blanchedalmond;
+}
+.menu li a:hover{
+  background-color: blanchedalmond;
+    color: rgb(97, 37, 13);
+}
